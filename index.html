@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Больница в Стамбуле — медицинский турецкий по шагам | Alterna</title>
+<meta name="description" content="Реальная история про ночь в стамбульском acil и 120 турецких слов, которых там не хватило. Путь пациента по шагам, интерактивная анатомия, конструктор жалоб, диалог с врачом и озвучка на выбор.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Больница в Стамбуле — медицинский турецкий по шагам">
+<meta property="og:description" content="Ночь в acil и 120 турецких слов, которых не хватило. Разбор с озвучкой, тренажёрами и диалогом с врачом.">
+<meta property="og:image" content="assets/video/gov-b2.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ================= ПИКСЕЛЬНЫЕ СПРАЙТЫ ================= -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="s-cloud" viewBox="0 0 28 12">
+      <g fill="currentColor" shape-rendering="crispEdges">
+        <rect x="8" y="0" width="8" height="2"/><rect x="6" y="2" width="13" height="2"/>
+        <rect x="3" y="4" width="19" height="2"/><rect x="1" y="6" width="25" height="2"/>
+        <rect x="0" y="8" width="28" height="2"/><rect x="2" y="10" width="23" height="2"/>
+      </g>
+    </symbol>
+    <symbol id="s-apple" viewBox="0 0 12 13">
+      <g shape-rendering="crispEdges">
+        <rect x="6" y="0" width="1" height="2" fill="#6b4423"/>
+        <rect x="7" y="1" width="3" height="1" fill="#5f8f2e"/><rect x="8" y="2" width="2" height="1" fill="#5f8f2e"/>
+        <rect x="3" y="2" width="6" height="1" fill="#d93a2b"/>
+        <rect x="2" y="3" width="8" height="6" fill="#d93a2b"/>
+        <rect x="3" y="9" width="6" height="2" fill="#b32a1e"/>
+        <rect x="4" y="11" width="4" height="1" fill="#b32a1e"/>
+        <rect x="3" y="4" width="1" height="2" fill="#ff8a7c"/>
+      </g>
+    </symbol>
+    <symbol id="s-cross" viewBox="0 0 11 11">
+      <g fill="currentColor" shape-rendering="crispEdges">
+        <rect x="4" y="0" width="3" height="11"/><rect x="0" y="4" width="11" height="3"/>
+      </g>
+    </symbol>
+    <symbol id="s-pill" viewBox="0 0 16 10">
+      <g shape-rendering="crispEdges">
+        <rect x="1" y="2" width="14" height="6" fill="#0b0b0b"/>
+        <rect x="2" y="3" width="6" height="4" fill="#2e86f0"/>
+        <rect x="8" y="3" width="6" height="4" fill="#ffffff"/>
+      </g>
+    </symbol>
+    <symbol id="s-walker" viewBox="0 0 12 20">
+      <g shape-rendering="crispEdges">
+        <rect x="4" y="0" width="4" height="4" fill="#e8b98f"/>
+        <rect x="3" y="0" width="6" height="1" fill="#3b2a1c"/>
+        <rect x="4" y="1" width="1" height="1" fill="#0b0b0b"/><rect x="7" y="1" width="1" height="1" fill="#0b0b0b"/>
+        <rect x="3" y="4" width="6" height="8" fill="#2e86f0"/>
+        <rect x="1" y="5" width="2" height="6" fill="#e8b98f"/>
+        <rect x="9" y="5" width="2" height="6" fill="#e8b98f"/>
+        <rect x="3" y="12" width="2" height="6" fill="#26364a"/>
+        <rect x="7" y="12" width="2" height="6" fill="#26364a"/>
+        <rect x="2" y="18" width="3" height="2" fill="#0b0b0b"/>
+        <rect x="7" y="18" width="3" height="2" fill="#0b0b0b"/>
+      </g>
+    </symbol>
+    <symbol id="s-bed" viewBox="0 0 28 14">
+      <g shape-rendering="crispEdges">
+        <rect x="0" y="4" width="28" height="4" fill="#ffffff" stroke="#0b0b0b" stroke-width="1"/>
+        <rect x="1" y="2" width="8" height="3" fill="#dfe9f2"/>
+        <rect x="0" y="8" width="2" height="6" fill="#0b0b0b"/>
+        <rect x="26" y="8" width="2" height="6" fill="#0b0b0b"/>
+        <rect x="24" y="0" width="4" height="5" fill="#0b0b0b"/>
+      </g>
+    </symbol>
+
+    <!-- ---- пиксельные иконки для карточек слов ---- -->
+    <symbol id="i-krankenhaus" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="2" y="4" width="12" height="11" fill="#fff"/><rect x="2" y="4" width="12" height="11" fill="none" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="6" y="1" width="4" height="3" fill="#d93a2b"/><rect x="7" y="0" width="2" height="4" fill="#d93a2b"/>
+      <rect x="7" y="6" width="2" height="6" fill="#d93a2b"/><rect x="5" y="8" width="6" height="2" fill="#d93a2b"/>
+      <rect x="3" y="12" width="2" height="3" fill="#2e86f0"/><rect x="11" y="12" width="2" height="3" fill="#2e86f0"/></g></symbol>
+
+    <symbol id="i-rettung" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="6" y="1" width="4" height="2" fill="#2e86f0"/>
+      <rect x="1" y="5" width="14" height="7" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="1" y="6" width="4" height="3" fill="#8fd0ff"/>
+      <rect x="10" y="6" width="2" height="5" fill="#d93a2b"/><rect x="8" y="8" width="6" height="2" fill="#d93a2b"/>
+      <rect x="3" y="12" width="3" height="3" fill="#0b0b0b"/><rect x="10" y="12" width="3" height="3" fill="#0b0b0b"/></g></symbol>
+
+    <symbol id="i-apotheke" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="2" y="2" width="12" height="10" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="7" y="4" width="2" height="6" fill="#4f9c46"/><rect x="5" y="6" width="6" height="2" fill="#4f9c46"/>
+      <rect x="7" y="12" width="2" height="3" fill="#0b0b0b"/><rect x="4" y="14" width="8" height="2" fill="#0b0b0b"/></g></symbol>
+
+    <symbol id="i-arzt" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="5" y="1" width="6" height="5" fill="#e8b98f"/><rect x="4" y="1" width="8" height="1" fill="#3b2a1c"/>
+      <rect x="6" y="3" width="1" height="1" fill="#0b0b0b"/><rect x="9" y="3" width="1" height="1" fill="#0b0b0b"/>
+      <rect x="3" y="7" width="10" height="9" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="7" y="7" width="2" height="4" fill="#2e86f0"/>
+      <rect x="4" y="10" width="2" height="2" fill="#0b0b0b"/><rect x="10" y="10" width="2" height="2" fill="#0b0b0b"/></g></symbol>
+
+    <symbol id="i-schwester" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="5" y="2" width="6" height="5" fill="#e8b98f"/>
+      <rect x="4" y="0" width="8" height="3" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="7" y="0" width="2" height="3" fill="#d93a2b"/><rect x="6" y="1" width="4" height="1" fill="#d93a2b"/>
+      <rect x="6" y="4" width="1" height="1" fill="#0b0b0b"/><rect x="9" y="4" width="1" height="1" fill="#0b0b0b"/>
+      <rect x="3" y="8" width="10" height="8" fill="#bfe3f7" stroke="#0b0b0b" stroke-width="1"/></g></symbol>
+
+    <symbol id="i-rezept" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="3" y="1" width="10" height="14" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="5" y="3" width="3" height="3" fill="#d93a2b"/>
+      <rect x="5" y="8" width="7" height="1" fill="#0b0b0b"/><rect x="5" y="10" width="7" height="1" fill="#0b0b0b"/>
+      <rect x="5" y="12" width="4" height="1" fill="#0b0b0b"/></g></symbol>
+
+    <symbol id="i-termin" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="2" y="3" width="12" height="12" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="2" y="3" width="12" height="3" fill="#0b0b0b"/>
+      <rect x="4" y="1" width="2" height="3" fill="#0b0b0b"/><rect x="10" y="1" width="2" height="3" fill="#0b0b0b"/>
+      <rect x="4" y="8" width="2" height="2" fill="#c8ccd2"/><rect x="7" y="8" width="2" height="2" fill="#2e86f0"/>
+      <rect x="10" y="8" width="2" height="2" fill="#c8ccd2"/><rect x="4" y="11" width="2" height="2" fill="#c8ccd2"/>
+      <rect x="7" y="11" width="2" height="2" fill="#c8ccd2"/></g></symbol>
+
+    <symbol id="i-pille" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="2" y="5" width="12" height="6" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="2" y="5" width="6" height="6" fill="#2e86f0"/><rect x="2" y="5" width="6" height="6" fill="none" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="3" y="6" width="2" height="1" fill="#8fd0ff"/></g></symbol>
+
+    <symbol id="i-flasche" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="5" y="1" width="6" height="2" fill="#0b0b0b"/>
+      <rect x="3" y="3" width="10" height="12" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="4" y="6" width="8" height="5" fill="#2e86f0"/>
+      <rect x="7" y="7" width="2" height="3" fill="#fff"/><rect x="6" y="8" width="4" height="1" fill="#fff"/></g></symbol>
+
+    <symbol id="i-spritze" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="1" y="7" width="3" height="2" fill="#0b0b0b"/>
+      <rect x="4" y="5" width="7" height="6" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="5" y="6" width="3" height="4" fill="#8fd0ff"/>
+      <rect x="11" y="6" width="3" height="4" fill="#0b0b0b"/><rect x="12" y="4" width="1" height="8" fill="#0b0b0b"/></g></symbol>
+
+    <symbol id="i-salbe" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="6" y="1" width="4" height="2" fill="#0b0b0b"/>
+      <rect x="4" y="3" width="8" height="4" fill="#c8ccd2" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="4" y="7" width="8" height="8" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="6" y="9" width="4" height="1" fill="#2e86f0"/><rect x="6" y="11" width="4" height="1" fill="#2e86f0"/></g></symbol>
+
+    <symbol id="i-tropfen" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="6" y="0" width="4" height="4" fill="#0b0b0b"/>
+      <rect x="4" y="4" width="8" height="9" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="5" y="8" width="6" height="4" fill="#8fd0ff"/>
+      <rect x="7" y="13" width="2" height="2" fill="#2e86f0"/><rect x="7" y="15" width="2" height="1" fill="#2e86f0"/></g></symbol>
+
+    <symbol id="i-kapsel" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="2" y="4" width="12" height="8" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="2" y="4" width="6" height="8" fill="#d93a2b"/><rect x="2" y="4" width="6" height="8" fill="none" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="3" y="5" width="2" height="1" fill="#ff8a7c"/></g></symbol>
+
+    <symbol id="i-verband" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="1" y="6" width="14" height="4" fill="#f7e9a4" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="5" y="4" width="6" height="8" fill="#f7e9a4" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="7" y="6" width="2" height="4" fill="#fff"/><rect x="6" y="7" width="4" height="2" fill="#fff"/></g></symbol>
+
+    <symbol id="i-blut" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="5" y="0" width="6" height="2" fill="#0b0b0b"/>
+      <rect x="5" y="2" width="6" height="13" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="6" y="8" width="4" height="6" fill="#d93a2b"/>
+      <rect x="6" y="4" width="4" height="1" fill="#c8ccd2"/><rect x="6" y="6" width="4" height="1" fill="#c8ccd2"/></g></symbol>
+
+    <symbol id="i-roentgen" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="1" y="2" width="14" height="12" fill="#0d1b2a" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="7" y="4" width="2" height="8" fill="#e8e8e8"/>
+      <rect x="4" y="5" width="3" height="1" fill="#e8e8e8"/><rect x="9" y="5" width="3" height="1" fill="#e8e8e8"/>
+      <rect x="4" y="8" width="3" height="1" fill="#e8e8e8"/><rect x="9" y="8" width="3" height="1" fill="#e8e8e8"/>
+      <rect x="4" y="11" width="3" height="1" fill="#e8e8e8"/><rect x="9" y="11" width="3" height="1" fill="#e8e8e8"/></g></symbol>
+
+    <symbol id="i-ultraschall" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="1" y="2" width="14" height="10" fill="#12202e" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="4" y="5" width="8" height="1" fill="#4f9c9c"/><rect x="3" y="6" width="10" height="3" fill="#4f9c9c"/>
+      <rect x="6" y="7" width="3" height="2" fill="#d93a2b"/>
+      <rect x="6" y="12" width="4" height="3" fill="#0b0b0b"/></g></symbol>
+
+    <symbol id="i-ekg" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="0" y="3" width="16" height="10" fill="#0d1b2a" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="1" y="8" width="4" height="1" fill="#5ad46a"/><rect x="5" y="6" width="1" height="3" fill="#5ad46a"/>
+      <rect x="6" y="10" width="1" height="2" fill="#5ad46a"/><rect x="7" y="4" width="1" height="8" fill="#5ad46a"/>
+      <rect x="8" y="7" width="1" height="3" fill="#5ad46a"/><rect x="9" y="8" width="6" height="1" fill="#5ad46a"/></g></symbol>
+
+    <symbol id="i-blutdruck" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="1" y="6" width="9" height="6" fill="#0b0b0b"/><rect x="2" y="7" width="7" height="4" fill="#bfe3f7"/>
+      <rect x="10" y="3" width="5" height="5" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="12" y="4" width="1" height="3" fill="#d93a2b"/><rect x="12" y="6" width="2" height="1" fill="#d93a2b"/></g></symbol>
+
+    <symbol id="i-fieber" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="6" y="0" width="4" height="11" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="7" y="6" width="2" height="5" fill="#d93a2b"/>
+      <rect x="5" y="11" width="6" height="5" fill="#d93a2b" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="11" y="2" width="2" height="1" fill="#0b0b0b"/><rect x="11" y="5" width="2" height="1" fill="#0b0b0b"/></g></symbol>
+
+    <symbol id="i-stuhl" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="3" y="2" width="10" height="6" fill="#2e86f0" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="2" y="8" width="12" height="3" fill="#2e86f0" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="3" y="11" width="2" height="5" fill="#0b0b0b"/><rect x="11" y="11" width="2" height="5" fill="#0b0b0b"/></g></symbol>
+
+    <symbol id="i-befund" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="2" y="1" width="12" height="14" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="4" y="3" width="8" height="1" fill="#0b0b0b"/><rect x="4" y="6" width="8" height="1" fill="#c8ccd2"/>
+      <rect x="4" y="8" width="8" height="1" fill="#c8ccd2"/><rect x="4" y="10" width="5" height="1" fill="#c8ccd2"/>
+      <rect x="9" y="11" width="4" height="4" fill="#2e86f0"/><rect x="10" y="12" width="2" height="2" fill="#fff"/></g></symbol>
+
+    <symbol id="i-ecard" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="1" y="4" width="14" height="9" fill="#bfe3f7" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="1" y="4" width="14" height="2" fill="#2e86f0"/>
+      <rect x="3" y="7" width="4" height="3" fill="#f7e9a4" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="8" y="7" width="5" height="1" fill="#0b0b0b"/><rect x="8" y="9" width="5" height="1" fill="#0b0b0b"/></g></symbol>
+
+    <symbol id="i-knochen" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="1" y="3" width="3" height="3" fill="#e8e8e8" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="3" y="5" width="4" height="3" fill="#e8e8e8" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="9" y="8" width="4" height="3" fill="#e8e8e8" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="12" y="10" width="3" height="3" fill="#e8e8e8" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="7" y="6" width="2" height="4" fill="#d93a2b"/></g></symbol>
+
+    <symbol id="i-wunde" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="2" y="5" width="12" height="6" fill="#f7e9a4" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="6" y="5" width="4" height="6" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="4" y="7" width="1" height="1" fill="#0b0b0b"/><rect x="4" y="9" width="1" height="1" fill="#0b0b0b"/>
+      <rect x="11" y="7" width="1" height="1" fill="#0b0b0b"/><rect x="11" y="9" width="1" height="1" fill="#0b0b0b"/></g></symbol>
+
+    <symbol id="i-becher" viewBox="0 0 16 16"><g shape-rendering="crispEdges">
+      <rect x="3" y="2" width="10" height="2" fill="#c8ccd2" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="4" y="4" width="8" height="11" fill="#fff" stroke="#0b0b0b" stroke-width="1"/>
+      <rect x="5" y="9" width="6" height="5" fill="#f7e9a4"/>
+      <rect x="5" y="6" width="6" height="1" fill="#c8ccd2"/></g></symbol>
+  </defs>
+</svg>
+
+<!-- ============ ШКАЛА: ХРОНОЛОГИЯ ТОЙ НОЧИ ============ -->
+<aside class="rail" id="rail" aria-label="Прогресс чтения — хронология ночи">
+  <div class="rail-head">
+    <span class="rail-clock" id="railClock">21:00</span>
+    <span class="rail-pct"><i id="railPct">0</i>%</span>
+  </div>
+  <div class="rail-track" id="railTrack">
+    <svg class="ecg" id="ecg" preserveAspectRatio="none" aria-hidden="true">
+      <path class="ecg-bg" id="ecgBg" fill="none"/>
+      <path class="ecg-fg" id="ecgFg" fill="none"/>
+    </svg>
+    <div class="stations" id="stations"></div>
+    <div class="rail-head-dot" id="railDot"><svg viewBox="0 0 12 20"><use href="#s-walker" width="12" height="20"/></svg></div>
+  </div>
+  <button class="rail-toggle" id="railToggle" aria-expanded="false">
+    <span class="rt-now" id="rtNow">Начало</span><span class="rt-ico">▲</span>
+  </button>
+</aside>
+
+<!-- ================= НАВИГАЦИЯ ================= -->
+<header class="nav">
+  <a class="brand" href="#top"><img src="assets/logo.svg" alt="Alterna"><span>Alterna</span></a>
+  <nav class="nav-links">
+    <a href="#istoriya">История</a>
+    <a href="#put">Путь</a>
+    <a href="#slova">Слова</a>
+    <a href="#telo">Тело</a>
+    <a href="#bol">Боль</a>
+    <a href="#apteka">Аптека</a>
+    <a href="#dialog">Диалог</a>
+    <a href="#trener">Тренажёр</a>
+  </nav>
+  <a class="nav-cta" href="#platforma">Платформа ➤</a>
+  <button class="burger" id="burger" aria-label="Открыть разделы" aria-expanded="false" aria-controls="sheet">
+    <i></i><i></i><i></i>
+  </button>
+</header>
+
+<!-- ============ МОБИЛЬНОЕ МЕНЮ ============ -->
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Разделы страницы" hidden>
+  <div class="sheet-in">
+    <div class="sheet-top">
+      <b class="display">Разделы</b>
+      <button class="sheet-x" id="sheetX" aria-label="Закрыть">✕</button>
+    </div>
+    <p class="sheet-sub">Страница идёт по времени той ночи — с 21:00 до 05:20.</p>
+    <ol class="sheet-list" id="sheetList"></ol>
+    <a class="btn btn-blue sheet-cta" href="#platforma">Платформа Alterna ➤</a>
+  </div>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="deco float cloud-w" style="left:3%;top:14%;width:150px"><svg viewBox="0 0 28 12"><use href="#s-cloud" width="28" height="12"/></svg></div>
+  <div class="deco float cloud-g" style="right:4%;top:9%;width:118px;animation-delay:-3s"><svg viewBox="0 0 28 12"><use href="#s-cloud" width="28" height="12"/></svg></div>
+  <div class="deco float cloud-w" style="left:9%;bottom:6%;width:96px;animation-delay:-1.6s"><svg viewBox="0 0 28 12"><use href="#s-cloud" width="28" height="12"/></svg></div>
+  <div class="deco float cloud-w" style="right:7%;bottom:10%;width:120px;animation-delay:-4.4s"><svg viewBox="0 0 28 12"><use href="#s-cloud" width="28" height="12"/></svg></div>
+
+  <div class="timeline-marks" id="tmarks">
+    <div class="tmark" style="left:5%;top:38%"><b>21:00</b><span>İlk ağrı</span></div>
+    <div class="tmark" style="left:8%;top:56%"><b>22:40</b><span>Taxi</span></div>
+    <div class="tmark" style="left:3%;top:74%"><b>23:15</b><span>Hasta kabul</span></div>
+    <div class="tmark" style="right:6%;top:38%"><b>02:30</b><span>Ultrason</span></div>
+    <div class="tmark" style="right:3%;top:52%"><b>04:10</b><span>Reçete</span></div>
+    <div class="tmark" style="right:8%;top:66%"><b>04:50</b><span>Eczane</span></div>
+  </div>
+
+  <div class="wrap hero-in">
+    <div class="hero-tags">
+      <span class="tag">Уровень A2 → B2</span>
+      <span class="tag dark">Медицинский турецкий</span>
+      <span class="tag">Реальная история</span>
+    </div>
+
+    <h1 class="display" id="heroTitle">Больница в Стамбуле</h1>
+    <div class="hero-sub">
+      <span class="chev">&gt;&gt;</span>
+      <span class="sub">120 слов, которых у меня не было</span>
+      <span class="chev">&gt;&gt;&gt;</span>
+    </div>
+
+    <div class="hero-figure">
+      <svg class="pat" viewBox="0 0 300 120" shape-rendering="crispEdges" role="img" aria-label="Пиксельная сцена: приёмный покой, пациент, врач и кушетка">
+        <g color="#ffffff"><use href="#s-cloud" width="28" height="12" x="0" y="0" transform="translate(14,8) scale(1.5)"/></g>
+        <g color="#e2e2e2"><use href="#s-cloud" width="28" height="12" x="0" y="0" transform="translate(178,4) scale(1.2)"/></g>
+
+        <rect x="0" y="96" width="300" height="24" fill="#e6e6e2"/>
+        <rect x="0" y="94" width="300" height="2" fill="#0b0b0b"/>
+        <rect x="0" y="104" width="300" height="1" fill="rgba(11,11,11,.14)"/>
+
+        <!-- табло с крестом -->
+        <rect x="232" y="30" width="42" height="30" fill="#ffffff" stroke="#0b0b0b" stroke-width="2"/>
+        <g color="#d93a2b"><use href="#s-cross" width="11" height="11" transform="translate(240,36) scale(1.5)"/></g>
+        <rect x="252" y="52" width="18" height="3" fill="#0b0b0b"/>
+        <rect x="252" y="42" width="18" height="3" fill="#0b0b0b"/>
+        <rect x="252" y="37" width="14" height="3" fill="#0b0b0b"/>
+
+        <!-- кушетка -->
+        <use href="#s-bed" width="28" height="14" transform="translate(26,58) scale(2.6)"/>
+
+        <!-- пациент и врач -->
+        <use href="#s-walker" width="12" height="20" transform="translate(122,54) scale(2.1)"/>
+        <use href="#s-walker" width="12" height="20" transform="translate(178,54) scale(2.1)"/>
+        <!-- халат врача поверх фигуры -->
+        <rect x="180" y="62" width="21" height="20" fill="#ffffff"/>
+        <rect x="186" y="62" width="8" height="7" fill="#2e86f0"/>
+        <rect x="182" y="72" width="4" height="4" fill="#0b0b0b"/>
+        <rect x="196" y="72" width="4" height="4" fill="#0b0b0b"/>
+
+        <!-- пиксельное яблоко на тумбе -->
+        <rect x="98" y="80" width="16" height="16" fill="#f2f2ef" stroke="#0b0b0b" stroke-width="1"/>
+        <use href="#s-apple" width="12" height="13" transform="translate(100,68) scale(1)"/>
+      </svg>
+
+      <div class="bubble rot hero-bubble">Anlamıyorum. Bunu yazabilir misiniz lütfen?</div>
+    </div>
+
+    <div class="hero-note-row">
+      <div class="note"><b>Заметка</b>Страница читается за 15 минут, слова остаются надолго. У каждой турецкой фразы есть кнопка ▶ — голос и скорость выбираются в панели «Озвучка» внизу справа.</div>
+    </div>
+
+    <a class="scroll-cue" href="#istoriya">Листай<i>▼</i></a>
+  </div>
+</section>
+
+<!-- ================= ИСТОРИЯ ================= -->
+<section class="sec night-bg grid-bg" id="istoriya">
+  <div class="wrap-n">
+    <div class="sec-head reveal">
+      <span class="num" data-par="0.05">01</span>
+      <div>
+        <h2 class="display">Как это было</h2>
+        <p>Всё, что ниже — правда. Включая куртку.</p>
+      </div>
+    </div>
+
+    <div class="story-rail">
+      <article class="act reveal"><div class="act-no" data-par="0.07">01</div><div class="act-body">
+        <p>У меня была страховка. Был ikamet. Был турецкий на B1 и сертификат, который это подтверждал.</p>
+        <p>Ночью выяснилось, что не работает ни одно из трёх.</p>
+      </div></article>
+
+      <article class="act reveal"><div class="act-no" data-par="0.07">02</div><div class="act-body">
+        <p>Началось в девять вечера. Справа внизу. Не резко. Как будто кто-то положил внутрь камень и забыл забрать.</p>
+        <p>К одиннадцати камень нагрелся.</p>
+      </div></article>
+
+      <article class="act reveal"><div class="act-no" data-par="0.07">03</div><div class="act-body">
+        <p>Такси. Acil. Двери открылись сами.</p>
+        <p>Внутри пахло ничем. Это оказалось хуже, чем если бы пахло лекарствами.</p>
+        <p>За стойкой женщина. Перед ней монитор старше меня.</p>
+      <figure class="act-art">
+        <svg viewBox="0 0 180 96" shape-rendering="crispEdges" role="img" aria-label="Автоматические двери приёмного покоя ночью">
+          <rect x="0" y="0" width="180" height="96" fill="#12202e"/>
+          <rect x="0" y="84" width="180" height="12" fill="#2a3a4a"/>
+          <rect x="18" y="14" width="144" height="70" fill="#e9eef2"/>
+          <rect x="24" y="20" width="60" height="64" fill="#8fd0ff"/>
+          <rect x="96" y="20" width="60" height="64" fill="#8fd0ff"/>
+          <rect x="84" y="14" width="12" height="70" fill="#0b0b0b"/>
+          <rect x="24" y="20" width="60" height="4" fill="#ffffff" opacity=".7"/>
+          <rect x="96" y="20" width="60" height="4" fill="#ffffff" opacity=".7"/>
+          <rect x="62" y="0" width="56" height="14" fill="#ffffff" stroke="#0b0b0b" stroke-width="2"/>
+          <g color="#d93a2b" transform="translate(66,2)"><use href="#s-cross" width="11" height="11"/></g>
+          <rect x="82" y="4" width="30" height="3" fill="#0b0b0b"/>
+          <rect x="82" y="9" width="22" height="3" fill="#0b0b0b"/>
+          <use href="#s-walker" width="12" height="20" transform="translate(112,52) scale(1.6)"/>
+        </svg>
+        <figcaption>Acil servis · 23:15</figcaption>
+      </figure>
+        <div class="dlg">
+          <div class="line"><span class="who">Она</span><span class="txt"><span class="de">Kimliğinizi alabilir miyim?</span><span class="ru">Можно ваш документ?</span></span></div>
+          <div class="line"><span class="who">Я</span><span class="txt">Это я понял. Отдал.</span></div>
+          <div class="line"><span class="who">Она</span><span class="txt"><span class="de">Şikâyetiniz nedir?</span><span class="ru">На что жалуетесь?</span></span></div>
+          <div class="line"><span class="who">Я</span><span class="txt">Это я не понял.</span></div>
+        </div>
+      </div></article>
+
+      <article class="act reveal"><div class="act-no" data-par="0.07">04</div><div class="act-body">
+        <p>Я знал слово <em class="de">fatura</em>. Знал <em class="de">randevu</em>, <em class="de">ikamet</em>, <em class="de">depozito</em>, <em class="de">kira sözleşmesi</em>. Я умел на турецком спорить с хозяином квартиры.</p>
+        <p class="punch">Я не умел на турецком сказать «тянет».</p>
+      </div></article>
+
+      <article class="act reveal"><div class="act-no" data-par="0.07">05</div><div class="act-body">
+        <div class="dlg">
+          <div class="line"><span class="who">Она</span><span class="txt"><span class="de">Tam olarak neresi ağrıyor?</span><span class="ru">Где именно болит?</span></span></div>
+          <div class="line"><span class="who">Я</span><span class="txt">Показал пальцем.</span></div>
+        </div>
+        <p>Палец в тот вечер был моим единственным турецким. Он справлялся лучше меня.</p>
+        <div class="dlg">
+          <div class="line"><span class="who">Она</span><span class="txt"><span class="de">Ne zamandan beri?</span><span class="ru">С какого времени?</span></span></div>
+          <div class="line"><span class="who">Я</span><span class="txt"><span class="de">Evet.</span></span></div>
+        </div>
+        <p>Женщина перешла на английский. Её английский был хуже моего турецкого. Мы вернулись к пальцу.</p>
+      </div></article>
+
+      <article class="act reveal"><div class="act-no" data-par="0.07">06</div><div class="act-body">
+        <p><em class="de">Bekleme salonu</em>. Синие стулья, привинченные к полу, чтобы никто не унёс.</p>
+        <p>Три часа. Автомат с кофе принимал только карту. Карта была в куртке. Куртка осталась в такси.</p>
+      <figure class="act-art">
+        <svg viewBox="0 0 180 96" shape-rendering="crispEdges" role="img" aria-label="Пустая зона ожидания: синие стулья, часы и кофейный автомат">
+          <rect x="0" y="0" width="180" height="96" fill="#1b2733"/>
+          <rect x="0" y="76" width="180" height="20" fill="#33414f"/>
+          <g fill="#2e86f0">
+            <rect x="14" y="52" width="22" height="6"/><rect x="14" y="40" width="22" height="10"/>
+            <rect x="42" y="52" width="22" height="6"/><rect x="42" y="40" width="22" height="10"/>
+            <rect x="70" y="52" width="22" height="6"/><rect x="70" y="40" width="22" height="10"/>
+            <rect x="98" y="52" width="22" height="6"/><rect x="98" y="40" width="22" height="10"/>
+          </g>
+          <g fill="#0b0b0b">
+            <rect x="16" y="58" width="4" height="18"/><rect x="30" y="58" width="4" height="18"/>
+            <rect x="44" y="58" width="4" height="18"/><rect x="58" y="58" width="4" height="18"/>
+            <rect x="72" y="58" width="4" height="18"/><rect x="86" y="58" width="4" height="18"/>
+            <rect x="100" y="58" width="4" height="18"/><rect x="114" y="58" width="4" height="18"/>
+          </g>
+          <rect x="140" y="30" width="28" height="46" fill="#e9eef2" stroke="#0b0b0b" stroke-width="2"/>
+          <rect x="146" y="36" width="16" height="12" fill="#8fd0ff"/>
+          <rect x="148" y="56" width="12" height="10" fill="#6b4423"/>
+          <rect x="76" y="8" width="24" height="24" fill="#ffffff" stroke="#0b0b0b" stroke-width="2"/>
+          <rect x="87" y="13" width="2" height="8" fill="#0b0b0b"/>
+          <rect x="87" y="19" width="7" height="2" fill="#0b0b0b"/>
+        </svg>
+        <figcaption>Bekleme salonu · три часа</figcaption>
+      </figure>
+      </div></article>
+
+      <article class="act reveal"><div class="act-no" data-par="0.07">07</div><div class="act-body">
+        <p>Врач молодой. Читает с планшета. Не поднимая головы:</p>
+        <div class="dlg">
+          <div class="line"><span class="who">Врач</span><span class="txt"><span class="de">Ağrı batıcı mı, künt mü?</span><span class="ru">Боль колющая или тупая?</span></span></div>
+        </div>
+        <p>Я не знал ни одного из двух слов.</p>
+        <p>Пятьдесят на пятьдесят. Как на экзамене, только вместо балла — аппендикс.</p>
+        <p class="punch">Batıcı.</p>
+        <p>Я выбрал первое.</p>
+      </div></article>
+
+      <article class="act reveal"><div class="act-no" data-par="0.07">08</div><div class="act-body">
+        <p>Дальше было слово <em class="de">kan tahlili</em>. Слово <em class="de">ultrason</em>. Слово <em class="de">kör bağırsak</em>, которое прозвучало четыре раза.</p>
+        <p>Понял я его на пятый. Когда врач взял ручку и нарисовал.</p>
+        <p>Мужчина с одиннадцатью годами медицинского образования объяснял мне анатомию рисунком.</p>
+      <figure class="act-art">
+        <svg viewBox="0 0 180 96" shape-rendering="crispEdges" role="img" aria-label="Экран УЗИ и врач, который рисует объяснение">
+          <rect x="0" y="0" width="180" height="96" fill="#0d1b2a"/>
+          <rect x="10" y="10" width="98" height="66" fill="#12202e" stroke="#8fd0ff" stroke-width="2"/>
+          <g fill="#4f9c9c">
+            <rect x="34" y="26" width="50" height="4"/><rect x="28" y="30" width="62" height="4"/>
+            <rect x="24" y="34" width="70" height="18"/><rect x="28" y="52" width="62" height="6"/>
+          </g>
+          <rect x="52" y="38" width="12" height="10" fill="#d93a2b"/>
+          <rect x="50" y="36" width="16" height="14" fill="none" stroke="#ffffff" stroke-width="2"/>
+          <rect x="10" y="80" width="98" height="4" fill="#8fd0ff"/>
+          <use href="#s-walker" width="12" height="20" transform="translate(130,34) scale(1.9)"/>
+          <rect x="132" y="42" width="21" height="20" fill="#ffffff"/>
+          <rect x="138" y="42" width="8" height="7" fill="#2e86f0"/>
+          <rect x="156" y="50" width="14" height="18" fill="#f6f6f4" stroke="#0b0b0b" stroke-width="2"/>
+          <rect x="159" y="55" width="8" height="2" fill="#0b0b0b"/>
+          <rect x="159" y="60" width="8" height="2" fill="#0b0b0b"/>
+        </svg>
+        <figcaption>Ultrason · 02:30</figcaption>
+      </figure>
+      </div></article>
+
+      <article class="act reveal"><div class="act-no" data-par="0.07">09</div><div class="act-body">
+        <p>Аппендицита не было.</p>
+        <p class="punch">Böbrek taşı.</p>
+        <p>Taş — камень. Я не соврал. Камень там правда был.</p>
+      </div></article>
+
+      <article class="act reveal"><div class="act-no" data-par="0.07">10</div><div class="act-body">
+        <p>В четыре утра мне выписали <em class="de">reçete</em>. В <em class="de">nöbetçi eczane</em>, единственной открытой на весь район, спросили, знаю ли я, как это принимать.</p>
+        <p>Я кивнул.</p>
+        <p>Я кивал весь вечер. Это была моя главная реплика.</p>
+      </div></article>
+
+      <article class="act reveal"><div class="act-no" data-par="0.07">11</div><div class="act-body">
+        <p>Дома я открыл тетрадь. Не приложение — тетрадь, потому что телефон разрядился ещё в приёмном.</p>
+        <p>И записал первое слово.</p>
+      <figure class="act-art">
+        <svg viewBox="0 0 180 96" shape-rendering="crispEdges" role="img" aria-label="Тетрадь, в которой записано слово batıcı">
+          <rect x="0" y="0" width="180" height="96" fill="#16202b"/>
+          <rect x="22" y="10" width="136" height="76" fill="#faf7ea" stroke="#0b0b0b" stroke-width="2"/>
+          <rect x="34" y="10" width="3" height="76" fill="#d93a2b"/>
+          <g fill="#c9d4e2">
+            <rect x="44" y="26" width="100" height="2"/><rect x="44" y="40" width="100" height="2"/>
+            <rect x="44" y="54" width="100" height="2"/><rect x="44" y="68" width="100" height="2"/>
+          </g>
+          <text x="46" y="24" font-family="Pixelify Sans, monospace" font-size="13" fill="#0b0b0b">batıcı</text>
+          <text x="46" y="38" font-family="IBM Plex Mono, monospace" font-size="8" fill="#6f6f6f">колющая</text>
+          <rect x="150" y="4" width="6" height="26" fill="#2e86f0" transform="rotate(28 153 17)"/>
+        </svg>
+        <figcaption>Тетрадь · 05:20</figcaption>
+      </figure>
+      </div></article>
+    </div>
+
+    <div class="story-end reveal">
+      <p class="punchline">batıcı</p>
+      <p class="after">Турецкий я, кстати, доучил.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ПУТЬ ПАЦИЕНТА (скролл-повествование) ================= -->
+<section class="sec sky-bg grid-bg" id="put">
+  <div class="deco float cloud-w" style="right:3%;top:3%;width:120px"><svg viewBox="0 0 28 12"><use href="#s-cloud" width="28" height="12"/></svg></div>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num" data-par="0.05">02</span>
+      <div>
+        <h2 class="display">Путь пациента</h2>
+        <p>Семь дверей. За каждой свои три-четыре фразы. Просто листай — фигура пойдёт по коридору вместе с тобой.</p>
+      </div>
+    </div>
+
+    <div class="journey">
+      <!-- прилипающая сцена -->
+      <div class="stage-wrap">
+        <div class="stage" id="stage">
+          <div class="doors" id="doors"></div>
+          <div class="corridor"></div>
+          <svg class="walker" id="walker" viewBox="0 0 12 20"><use href="#s-walker"/></svg>
+          <div class="bubble rot stage-bubble" id="stageBubble"></div>
+          <div class="stage-hud">
+            <span class="k" id="spK">Шаг 1 / 7</span>
+            <div class="j-dots" id="jDots"></div>
+          </div>
+        </div>
+        <div class="scroll-hint" id="scrollHint"><i>▼</i> листай, чтобы идти дальше</div>
+      </div>
+
+      <!-- панели шагов, генерируются из JOURNEY -->
+      <div class="steps" id="steps"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= АВСТРИЯ ≠ ГЕРМАНИЯ ================= -->
+<section class="sec white-bg" id="avstriya">
+  <div class="wrap-n">
+    <div class="sec-head reveal">
+      <span class="num" data-par="0.05">03</span>
+      <div>
+        <h2 class="display">Учебник ≠ больница</h2>
+        <p>Учебник учит полные слова. В больнице говорят короче, и половину учебных слов на вывесках не найдёшь. Шесть подмен, из-за которых теряешься на входе.</p>
+      </div>
+    </div>
+    <p class="swipe-hint">Листай таблицу вбок</p>
+    <div class="tbl-wrap reveal">
+      <table>
+        <thead><tr><th>Говорят в Турции</th><th>В учебнике</th><th>Что это</th></tr></thead>
+        <tbody id="atTable"></tbody>
+      </table>
+    </div>
+    <div class="note reveal" style="margin-top:20px;max-width:60ch">
+      <b>Заметка</b>Каждый, кто узнает, что ты болеешь, скажет <b>Geçmiş olsun</b> — «пусть пройдёт». Медсестра, таксист, сосед. Отвечают <b>Teşekkür ederim</b> или <b>Sağ olun</b>. Ответишь так же — и ты уже не турист.
+    </div>
+  </div>
+</section>
+
+<!-- ================= СЛОВАРЬ ================= -->
+<section class="sec paper-bg grid-bg" id="slova">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num" data-par="0.05">04</span>
+      <div>
+        <h2 class="display">Словарь</h2>
+        <p>Цвет полоски — последняя гласная слова. По ней выбирается окончание: hastane → hastaneler, ilaç → ilaçlar. Ты видишь окончание раньше, чем читаешь слово. Кнопка ▶ читает вслух выбранным голосом.</p>
+      </div>
+    </div>
+
+    <div class="legend reveal">
+      <b><i class="i-der"></i>a ı o u → -lar</b><b><i class="i-die"></i>e i ö ü → -ler</b>
+      <b style="background:#f0f0ec">глагол, признак</b>
+    </div>
+
+    <!-- витрина: избранные слова с пиксельными иллюстрациями -->
+    <section class="showcase reveal" id="showcase" aria-roledescription="карусель" aria-label="Избранные слова">
+      <div class="sc-vp" id="scVp">
+        <div class="sc-track" id="scTrack"></div>
+      </div>
+      <div class="sc-bar"><i id="scBar"></i></div>
+      <div class="sc-ctrl">
+        <button class="sc-nav" id="scPrev" aria-label="Предыдущее слово">◀</button>
+        <div class="sc-dots" id="scDots" role="tablist"></div>
+        <button class="sc-nav" id="scNext" aria-label="Следующее слово">▶</button>
+        <button class="sc-play" id="scPlay" aria-label="Пауза показа">❚❚</button>
+      </div>
+    </section>
+
+    <p class="swipe-hint">Листай категории</p>
+    <div class="tabs reveal" id="wTabs"></div>
+    <div class="wgrid" id="wGrid"></div>
+    <p class="mono-cap reveal" style="margin-top:18px" id="wCount"></p>
+  </div>
+</section>
+
+<!-- ================= АНАТОМИЯ ================= -->
+<section class="sec sky-bg" id="telo">
+  <div class="deco float cloud-w" style="left:2%;top:8%;width:104px"><svg><use href="#s-cloud"/></svg></div>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num" data-par="0.05">05</span>
+      <div>
+        <h2 class="display">Тело по клеточкам</h2>
+        <p>Тыкай в фигуру. Кнопка «Рентген» переключает на внутренние органы — те самые слова, которые врач произносит быстро и один раз.</p>
+      </div>
+    </div>
+
+    <div class="anat reveal">
+      <div class="anat-fig">
+        <div class="btn-row" style="margin-bottom:14px">
+          <button class="btn btn-sm" id="xrayBtn">▣ Рентген</button>
+          <span class="mono-cap" id="anatMode">Снаружи</span>
+        </div>
+        <svg viewBox="0 0 120 210" shape-rendering="crispEdges" id="bodySvg" role="img" aria-label="Интерактивная схема тела">
+          <rect id="bodyBg" x="0" y="0" width="120" height="210" fill="#ffffff"/>
+
+          <!-- ВНЕШНИЙ СЛОЙ -->
+          <g id="layerOut">
+            <rect x="46" y="10" width="28" height="30" fill="#e8b98f" stroke="#0b0b0b"/>
+            <rect x="44" y="8" width="32" height="6" fill="#3b2a1c"/>
+            <rect x="53" y="22" width="4" height="3" fill="#0b0b0b"/><rect x="63" y="22" width="4" height="3" fill="#0b0b0b"/>
+            <rect x="58" y="27" width="4" height="5" fill="#d8a67c"/>
+            <rect x="53" y="35" width="14" height="3" fill="#b8776a"/>
+            <rect x="42" y="20" width="4" height="8" fill="#e8b98f" stroke="#0b0b0b"/>
+            <rect x="74" y="20" width="4" height="8" fill="#e8b98f" stroke="#0b0b0b"/>
+            <rect x="53" y="40" width="14" height="8" fill="#e8b98f" stroke="#0b0b0b"/>
+            <rect x="36" y="48" width="48" height="46" fill="#2e86f0" stroke="#0b0b0b"/>
+            <rect x="40" y="94" width="40" height="30" fill="#e8b98f" stroke="#0b0b0b"/>
+            <rect x="22" y="52" width="14" height="46" fill="#2e86f0" stroke="#0b0b0b"/>
+            <rect x="84" y="52" width="14" height="46" fill="#2e86f0" stroke="#0b0b0b"/>
+            <rect x="22" y="98" width="14" height="16" fill="#e8b98f" stroke="#0b0b0b"/>
+            <rect x="84" y="98" width="14" height="16" fill="#e8b98f" stroke="#0b0b0b"/>
+            <rect x="24" y="114" width="3" height="7" fill="#e8b98f" stroke="#0b0b0b"/>
+            <rect x="29" y="114" width="3" height="8" fill="#e8b98f" stroke="#0b0b0b"/>
+            <rect x="88" y="114" width="3" height="8" fill="#e8b98f" stroke="#0b0b0b"/>
+            <rect x="93" y="114" width="3" height="7" fill="#e8b98f" stroke="#0b0b0b"/>
+            <rect x="42" y="124" width="16" height="58" fill="#26364a" stroke="#0b0b0b"/>
+            <rect x="62" y="124" width="16" height="58" fill="#26364a" stroke="#0b0b0b"/>
+            <rect x="42" y="148" width="16" height="8" fill="#3d5069"/>
+            <rect x="62" y="148" width="16" height="8" fill="#3d5069"/>
+            <rect x="38" y="182" width="20" height="10" fill="#0b0b0b"/>
+            <rect x="62" y="182" width="20" height="10" fill="#0b0b0b"/>
+            <rect x="38" y="192" width="6" height="4" fill="#e8b98f" stroke="#0b0b0b"/>
+            <rect x="76" y="192" width="6" height="4" fill="#e8b98f" stroke="#0b0b0b"/>
+          </g>
+
+          <!-- РЕНТГЕН -->
+          <g id="layerIn" style="display:none">
+            <rect x="46" y="10" width="28" height="30" fill="none" stroke="#8fd0ff" stroke-width="2"/>
+            <rect x="52" y="16" width="16" height="12" fill="#1a3550"/>
+            <rect x="53" y="34" width="14" height="4" fill="#8fd0ff"/>
+            <rect x="56" y="40" width="8" height="8" fill="#8fd0ff"/>
+            <rect x="36" y="48" width="48" height="46" fill="none" stroke="#8fd0ff" stroke-width="2"/>
+            <rect x="40" y="94" width="40" height="30" fill="none" stroke="#8fd0ff" stroke-width="2"/>
+            <rect x="38" y="54" width="16" height="26" fill="#4f9c9c" opacity=".85"/>
+            <rect x="66" y="54" width="16" height="26" fill="#4f9c9c" opacity=".85"/>
+            <rect x="54" y="58" width="12" height="14" fill="#d93a2b"/>
+            <rect x="56" y="72" width="6" height="5" fill="#d93a2b"/>
+            <rect x="38" y="82" width="18" height="12" fill="#8a5a3b"/>
+            <rect x="58" y="84" width="18" height="12" fill="#c48a4a"/>
+            <rect x="42" y="100" width="9" height="12" fill="#a4506a"/>
+            <rect x="69" y="100" width="9" height="12" fill="#a4506a"/>
+            <rect x="58" y="48" width="4" height="46" fill="#e8e8e8"/>
+            <g fill="#e8e8e8">
+              <rect x="40" y="56" width="18" height="3"/><rect x="40" y="64" width="18" height="3"/><rect x="40" y="72" width="18" height="3"/>
+              <rect x="62" y="56" width="18" height="3"/><rect x="62" y="64" width="18" height="3"/><rect x="62" y="72" width="18" height="3"/>
+            </g>
+            <rect x="26" y="52" width="6" height="46" fill="#e8e8e8"/>
+            <rect x="88" y="52" width="6" height="46" fill="#e8e8e8"/>
+            <rect x="47" y="124" width="6" height="58" fill="#e8e8e8"/>
+            <rect x="67" y="124" width="6" height="58" fill="#e8e8e8"/>
+            <rect x="43" y="146" width="14" height="10" fill="#cfe3f5"/>
+            <rect x="63" y="146" width="14" height="10" fill="#cfe3f5"/>
+          </g>
+
+          <!-- ХОТСПОТЫ -->
+          <g id="hotOut"></g>
+          <g id="hotIn" style="display:none"></g>
+        </svg>
+      </div>
+
+      <div class="anat-side">
+        <div class="anat-out" id="anatOut">
+          <p class="ao-hint">Ткни в любую часть тела слева — или выбери из списка снизу. Слово появится здесь вместе с примером и озвучкой.</p>
+        </div>
+        <p class="swipe-hint">Листай список</p>
+        <div class="anat-list" id="anatList"></div>
+        <div class="note">
+          <b>Как это спасает</b>Врач почти никогда не спрашивает «что у вас». Он спрашивает <b>«Neresi ağrıyor?»</b> — где болит. Часть тела с окончанием «мой»: <b>Karnım.</b> Одно слово уже считается ответом.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= БОЛЬ ================= -->
+<section class="sec white-bg" id="bol">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num" data-par="0.05">06</span>
+      <div>
+        <h2 class="display">Слово, которое склеивается</h2>
+        <p>Турок не говорит «моя голова» двумя словами. «Мой» приклеивается к голове окончанием: baş + ım = başım. Иногда слово по дороге меняется. Собери сам.</p>
+      </div>
+    </div>
+
+    <div class="smz reveal">
+      <div class="smz-picks" id="smzPicks"></div>
+      <div class="smz-stage" id="smzStage">
+        <div class="blk b1" id="blk1">baş</div>
+        <span class="smz-plus" id="smzPlus">+</span>
+        <div class="blk b2" id="blk2">-ım</div>
+        <div class="smz-res" id="smzRes">
+          <div class="blk merged" id="blkM">başım</div>
+          <div class="ru" id="smzRu"></div>
+        </div>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-blue" id="smzGo">▣ Склеить</button>
+        <button class="btn btn-white btn-sm" id="smzSay">▶ Прослушать</button>
+        <button class="btn btn-white btn-sm" id="smzReset">↺ Заново</button>
+      </div>
+
+      <div class="smz-rule">
+        <div class="bad"><span class="mk">✕</span><div><b>Benim başımda ağrı var.</b><br><span style="font-size:12.5px;color:#6f6f6f">Формально понятно. Звучит как перевод из словаря.</span></div></div>
+        <div class="good"><span class="mk">✓</span><div><b>Başım ağrıyor.</b><br><span style="font-size:12.5px;color:#6f6f6f">Так говорят. «Мой» уже сидит в окончании <b>-ım</b>, слово <b>benim</b> не нужно.</span></div></div>
+      </div>
+    </div>
+
+    <!-- МАШИНА ЖАЛОБ -->
+    <h3 class="display reveal" style="margin:56px 0 8px">Машина жалоб</h3>
+    <p class="lead reveal" style="max-width:60ch;margin-bottom:26px;color:var(--ink-2)">
+      Врачу нужны четыре вещи: <b>где</b>, <b>как давно</b>, <b>какого характера</b>, <b>насколько сильно</b>. Собери ответ кликами — фраза соберётся сама.
+    </p>
+
+    <div class="machine reveal">
+      <div class="m-rows">
+        <div class="m-row"><b>1 · Где болит</b><div class="chips" id="mWhere"></div></div>
+        <div class="m-row"><b>2 · Как давно</b><div class="chips" id="mWhen"></div></div>
+        <div class="m-row"><b>3 · Характер боли</b><div class="chips" id="mKind"></div></div>
+        <div class="m-row"><b>4 · Сила по шкале</b><div class="chips" id="mScale"></div></div>
+      </div>
+      <div class="m-out">
+        <span class="mo-cap">Твоя жалоба</span>
+        <div class="mo-de"><span id="moDe">Выбери варианты сверху</span><button class="say say-lg" id="moSay" aria-label="Прослушать">▶</button></div>
+        <div class="mo-ru" id="moRu"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= СИМПТОМЫ ================= -->
+<section class="sec paper-bg grid-bg" id="simptomy">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num" data-par="0.05">07</span>
+      <div>
+        <h2 class="display">Три рабочие конструкции</h2>
+        <p>Всё, что ты хочешь сказать про своё состояние, влезает в одну из трёх. Подставляй что угодно.</p>
+      </div>
+    </div>
+
+    <div class="wgrid reveal" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+      <div class="card">
+        <span class="c-ico">🤒</span>
+        <span class="tag dark" style="margin-bottom:12px">Симптом</span>
+        <p style="font-size:19px;font-weight:600;margin:6px 0"><span style="color:var(--blue)">…</span>-(ı)m var</p>
+        <p style="font-size:13.5px;color:var(--ink-3);margin-bottom:12px">У меня есть …</p>
+        <p style="font-size:14px">Kuru <b>öksürüğüm</b> var.<span style="display:block;font-size:12.5px;color:var(--ink-3)">У меня сухой кашель.</span></p>
+      </div>
+      <div class="card">
+        <span class="c-ico">📄</span>
+        <span class="tag" style="margin-bottom:12px">Диагноз поставлен</span>
+        <p style="font-size:19px;font-weight:600;margin:6px 0">Bana <span style="color:var(--blue)">…</span> teşhisi kondu</p>
+        <p style="font-size:13.5px;color:var(--ink-3);margin-bottom:12px">Мне поставили диагноз …</p>
+        <p style="font-size:14px">Bana <b>zatürre</b> teşhisi kondu.<span style="display:block;font-size:12.5px;color:var(--ink-3)">Мне поставили воспаление лёгких.</span></p>
+      </div>
+      <div class="card">
+        <span class="c-ico">🤔</span>
+        <span class="tag dark" style="margin-bottom:12px">Подозрение</span>
+        <p style="font-size:19px;font-weight:600;margin:6px 0">Galiba <span style="color:var(--blue)">…</span></p>
+        <p style="font-size:13.5px;color:var(--ink-3);margin-bottom:12px">Кажется, …</p>
+        <p style="font-size:14px">Galiba kolum <b>kırık</b>.<span style="display:block;font-size:12.5px;color:var(--ink-3)">Кажется, у меня перелом руки.</span></p>
+      </div>
+    </div>
+
+    <h3 class="display reveal" style="margin:52px 0 22px">Болезни и симптомы</h3>
+    <div class="wgrid" id="symGrid"></div>
+  </div>
+</section>
+
+<!-- ================= АПТЕКА ================= -->
+<section class="sec night-bg grid-bg" id="apteka">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num" data-par="0.05">08</span>
+      <div>
+        <h2 class="display">Инструкция на коробке</h2>
+        <p>Четыре формулировки, которые решают, вылечишься ты или нет. Нажми на любую — увидишь, что она значит по часам.</p>
+      </div>
+    </div>
+
+    <div class="dose reveal" id="doseBtns"></div>
+    <div class="dose-vis reveal" id="doseVis">
+      <div class="dv-title">Выбери формулировку сверху</div>
+      <div class="dv-body">Фармацевт произнесёт её один раз и очень быстро. Лучше узнать её заранее.</div>
+    </div>
+
+    <h3 class="gal-title display reveal" style="margin:52px 0 22px">Лекарства и процедуры</h3>
+    <div class="wgrid" id="medGrid"></div>
+
+    <div class="note reveal" style="margin-top:26px;max-width:62ch">
+      <b>Одна фраза, которая экономит здоровье</b>Если ты не понял, как принимать — не кивай. Скажи: <b>Bunu bana yazabilir misiniz?</b> — «Можете мне это написать?» В турецкой аптеке схему приёма часто пишут прямо на коробке.
+    </div>
+  </div>
+</section>
+
+<!-- ================= ДИАЛОГ-СИМУЛЯТОР ================= -->
+<section class="sec sky-bg" id="dialog">
+  <div class="deco float cloud-w" style="right:5%;top:6%;width:126px"><svg><use href="#s-cloud"/></svg></div>
+  <div class="deco float cloud-g" style="left:4%;bottom:8%;width:98px;animation-delay:-2.2s"><svg><use href="#s-cloud"/></svg></div>
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num" data-par="0.05">09</span>
+      <div>
+        <h2 class="display">Приём. Восемь реплик</h2>
+        <p>Врач спрашивает — ты отвечаешь. Три варианта, один правильный. Разбор после каждого ответа.</p>
+      </div>
+    </div>
+
+    <div class="sim reveal">
+      <div class="sim-top">
+        <span class="ava">✚</span>
+        <div><b>Dr. Demir</b><small>Acil Tıp · İstanbul</small></div>
+        <span class="sim-score" id="simScore">0 / 8</span>
+      </div>
+      <div class="sim-feed" id="simFeed"></div>
+      <div class="sim-opts" id="simOpts"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ТРЕНАЖЁР ================= -->
+<section class="sec white-bg" id="trener">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num" data-par="0.05">10</span>
+      <div>
+        <h2 class="display">Тренажёр</h2>
+        <p>Двенадцать вопросов по шести темам. В конце график покажет, где именно у тебя дыра.</p>
+      </div>
+    </div>
+
+    <div class="quiz reveal">
+      <div id="quizLive">
+        <div class="q-bar">
+          <span class="q-count" id="qCount">1 / 12</span>
+          <span class="q-track"><i id="qFill"></i></span>
+          <span class="q-cat" id="qCat">—</span>
+        </div>
+        <p class="q-text" id="qText"></p>
+        <p class="q-hint" id="qHint"></p>
+        <div class="q-opts" id="qOpts"></div>
+        <div class="q-expl" id="qExpl"></div>
+        <div class="q-foot"><button class="btn btn-blue" id="qNext" disabled>Дальше ▶</button></div>
+      </div>
+
+      <div class="q-result" id="quizResult">
+        <div class="qr-top">
+          <svg class="donut" viewBox="0 0 42 42" id="donut"></svg>
+          <div class="qr-score"><span class="big" id="qrBig">0</span><span class="lbl">из 12</span></div>
+        </div>
+        <p class="qr-verdict" id="qrVerdict"></p>
+        <p class="qr-sub" id="qrSub"></p>
+        <div class="bars" id="qrBars"></div>
+        <div class="btn-row" style="justify-content:center">
+          <button class="btn btn-white" id="qAgain">↺ Ещё раз</button>
+          <a class="btn btn-blue" href="#platforma">Закрыть дыры ➤</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ШПАРГАЛКА ================= -->
+<section class="sec paper-bg grid-bg" id="shpora">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num" data-par="0.05">11</span>
+      <div>
+        <h2 class="display">Шпаргалка на 12 фраз</h2>
+        <p>Если из всей страницы ты запомнишь только это — уже хватит, чтобы тебя поняли. Можно распечатать и убрать в кошелёк к kimlik.</p>
+      </div>
+    </div>
+    <div class="cheat" id="cheat"></div>
+    <div class="btn-row reveal" style="margin-top:26px">
+      <button class="btn btn-white" onclick="window.print()">⎙ Распечатать</button>
+      <button class="btn btn-blue" id="cheatPlay">▶ Прослушать все 12</button>
+      <button class="btn btn-white btn-sm" id="cheatStop">■ Стоп</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ALTERNA ================= -->
+<section class="sec night-bg grid-bg" id="platforma">
+  <div class="wrap">
+    <div class="st-hero reveal">
+      <img src="assets/logo.svg" alt="Alterna" class="st-logo">
+      <span class="mono-cap" style="letter-spacing:.28em">Платформа Alterna</span>
+      <h2 class="display">Турецкий, собранный в одном месте</h2>
+      <p class="lead" style="max-width:64ch;margin-inline:auto;color:#b9b9b9">
+        Эта страница — один разбор одной ситуации. На платформе так разобран весь турецкий от A0 до C1:
+        грамматика по шагам, лексика по темам, диалоги и аудирование. Объяснения на русском.
+      </p>
+    </div>
+
+    <div class="stats reveal">
+      <div class="stat"><b data-count="128">0</b><span>гайдов по грамматике</span></div>
+      <div class="stat"><b data-count="131">0</b><span>блок лексики</span></div>
+      <div class="stat"><b data-count="109">0</b><span>интерактивных ресурсов</span></div>
+      <div class="stat"><b data-count="1716">0</b><span>материалов по уровням</span></div>
+    </div>
+
+    <div class="feats">
+      <article class="feat reveal"><span class="fi">▤</span><h3>128 гайдов A0→C1</h3><p>58 для A1–A2 и 70 для B1–C1. Грамматика по шагам, через русский, как на этой странице.</p></article>
+      <article class="feat reveal" data-d="1"><span class="fi">♪</span><h3>131 блок лексики</h3><p>Не список слов, а то, что реально говорят. По темам: документы, банк, телефон, работа, быт.</p></article>
+      <article class="feat reveal" data-d="2"><span class="fi">◈</span><h3>109 интерактивных ресурсов</h3><p>Слова, тексты, диалоги, аудирование, игры на запоминание. 63 для A0–A2 и 46 для B1–C1.</p></article>
+      <article class="feat reveal" data-d="3"><span class="fi">✚</span><h3>32 блока по экзаменам</h3><p>A1, A2, B1, B2, C1 — по каждому уровню отдельно. Выбираешь свой и идёшь по блокам.</p></article>
+      <article class="feat reveal" data-d="4"><span class="fi">◉</span><h3>36 гайдов по работе</h3><p>Собеседование, звонки, письма. Для тех, кто ищет работу в Турции или уже работает.</p></article>
+      <article class="feat reveal" data-d="5"><span class="fi">▶</span><h3>1716 материалов</h3><p>Фильмы, книги, мультфильмы, подкасты, приложения, YouTube. Разложены по уровням: видно, что тебе уже по силам.</p></article>
+    </div>
+
+    <h3 class="gal-title display reveal">Как это выглядит внутри</h3>
+    <div class="gallery gallery-phone">
+      <figure class="reveal"><img loading="lazy" src="assets/platform/gov-a1-1.webp" width="560" height="1212" alt="Урок Alterna уровня A1: банк, телефон, документы"><figcaption>A1 · Банк, телефон, документы</figcaption></figure>
+      <figure class="reveal"><img loading="lazy" src="assets/platform/gov-b2-1.webp" width="560" height="1212" alt="Урок Alterna уровня B2: документы и госучреждения"><figcaption>B2 · Документы и госучреждения</figcaption></figure>
+      <figure class="reveal"><img loading="lazy" src="assets/platform/gov-work-1.webp" width="560" height="1212" alt="Гайд Alterna «Рабочий турецкий»"><figcaption>B1 · Рабочий турецкий: собеседование, звонки, письма</figcaption></figure>
+    </div>
+
+    <h3 class="gal-title display reveal">Живьём</h3>
+    <p class="vid-lead reveal">Запись экрана и два скриншота с телефона. Ничего не приукрашено — просто как это листается.</p>
+    <div class="vids vids-phone">
+      <figure class="vid reveal">
+        <video src="assets/video/gov-b2.mp4" poster="assets/video/gov-b2.jpg" autoplay muted loop playsinline preload="metadata"
+               aria-label="Урок уровня B2 про документы на телефоне"></video>
+        <figcaption><b>Урок на телефоне</b>B2 · Документы и госучреждения. Открывается и в очереди в больнице.</figcaption>
+      </figure>
+      <figure class="vid reveal" data-d="1">
+        <img loading="lazy" src="assets/platform/ph-IMG_2599.webp" width="540" height="1169" alt="Тренажёр условной формы на сценариях из жизни">
+        <figcaption><b>Сценарии</b>Восемь ситуаций, где нужна условная форма. Под каждой разбор грамматики.</figcaption>
+      </figure>
+      <figure class="vid reveal" data-d="2">
+        <img loading="lazy" src="assets/platform/ph-IMG_2608.webp" width="540" height="1169" alt="Гайд о гармонии гласных по шагам">
+        <figcaption><b>Гайд по шагам</b>Гармония гласных — та самая, что красит полоски в словаре выше.</figcaption>
+      </figure>
+    </div>
+
+    <div class="st-story reveal">
+      <p class="mono-cap">Из одного сообщения</p>
+      <p>Нам написала ученица. Турецкий она выучила на слух: понимать понимала, а говорить стеснялась. Даже когда знала ответ.</p>
+      <p>Начала разбирать грамматику по шагам. И поняла, почему отвечает именно так, а не иначе.</p>
+      <p>Её слова: «Сразу появилась уверенность. Сразу барьер прошёл».</p>
+      <p class="punch">Понимать, как устроена фраза, — ровно то, чего мне не хватило в acil.</p>
+    </div>
+
+    <h3 class="gal-title display reveal">Что пишут</h3>
+    <div class="reviews">
+      <img loading="lazy" class="reveal" src="assets/reviews/rv10.webp" width="620" height="939" alt="Отзыв о платформе Alterna">
+      <img loading="lazy" class="reveal" src="assets/reviews/rv1.webp" width="620" height="202" alt="Отзыв о платформе Alterna">
+      <img loading="lazy" class="reveal" src="assets/reviews/rv9.webp" width="620" height="620" alt="Отзыв о платформе Alterna">
+      <img loading="lazy" class="reveal" src="assets/reviews/rv2.webp" width="620" height="257" alt="Отзыв о платформе Alterna">
+      <img loading="lazy" class="reveal" src="assets/reviews/rv11.webp" width="620" height="956" alt="Отзыв о платформе Alterna">
+      <img loading="lazy" class="reveal" src="assets/reviews/rv5.webp" width="620" height="307" alt="Отзыв о платформе Alterna">
+      <img loading="lazy" class="reveal" src="assets/reviews/rv6.webp" width="620" height="522" alt="Отзыв о платформе Alterna">
+      <img loading="lazy" class="reveal" src="assets/reviews/rv3.webp" width="620" height="150" alt="Отзыв о платформе Alterna">
+      <img loading="lazy" class="reveal" src="assets/reviews/rv7.webp" width="620" height="250" alt="Отзыв о платформе Alterna">
+      <img loading="lazy" class="reveal" src="assets/reviews/rv8.webp" width="620" height="181" alt="Отзыв о платформе Alterna">
+    </div>
+    <p class="price-note reveal" style="margin-top:14px">Скриншоты настоящих переписок. Имена и фотографии убраны.</p>
+
+    <h3 class="gal-title display reveal">Цена</h3>
+    <div class="prices prices-one">
+      <article class="price best reveal">
+        <span class="p-flag">всё сразу</span>
+        <span class="p-lvl">A0 → C1</span>
+        <p class="p-desc">Вся платформа целиком: грамматика, лексика, экзамены, работа и материалы.</p>
+        <p class="p-num">$30</p>
+        <ul class="p-list">
+          <li>Один раз — доступ навсегда, без подписки</li>
+          <li>128 гайдов, 131 блок лексики, 109 ресурсов</li>
+          <li>32 блока по экзаменам и 36 гайдов по работе</li>
+          <li>Открывается с телефона за пару минут</li>
+        </ul>
+        <a class="btn btn-white" style="width:100%;justify-content:center" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener">Получить доступ за $30 ➤</a>
+      </article>
+    </div>
+
+    <p class="price-note reveal">
+      $30 за 128 гайдов — меньше 24 центов за гайд. Лексика, экзамены и материалы уже внутри.
+      Сомневаешься? <a class="wa-link" href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener">Спроси в WhatsApp</a>: ответим, что внутри и с чего начать.
+    </p>
+
+    <div class="final reveal">
+      <div>
+        <span class="mono-cap">Хватит собирать турецкий по вкладкам</span>
+        <h3>Всё уже собрано</h3>
+        <p>128 гайдов по грамматике. 131 блок лексики. 109 интерактивных ресурсов. 32 блока по экзаменам. 36 гайдов по работе. 1716 материалов по уровням. Объяснения на русском, от A0 до C1.</p>
+      </div>
+      <div class="fr">
+        <a class="btn btn-white" href="https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41" target="_blank" rel="noopener">Получить доступ ➤</a>
+        <p class="fc-small">Доступ навсегда. Платишь один раз — $30.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ФУТЕР ================= -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div class="foot-brand"><img src="assets/logo.svg" alt="Alterna"><span>Alterna</span></div>
+      <a href="https://wa.me/message/RCHLEOGGLZ5OC1" target="_blank" rel="noopener">Вопросы в WhatsApp</a>
+    </div>
+    <p class="disclaimer">
+      Материал языковой, не медицинский. Он помогает объясниться с врачом, но не заменяет врача и не является медицинской консультацией.
+      В экстренной ситуации в Турции звони <b>112</b>: скорая, полиция и пожарные.
+      Озвучка работает через встроенный синтез речи браузера: набор голосов зависит от системы.
+    </p>
+  </div>
+</footer>
+
+<!-- ================= ОЗВУЧКА ================= -->
+<aside class="voice-dock" id="voiceDock">
+  <div class="vd-head" id="vdHead">
+    <span class="vd-dot" id="vdDot"></span>
+    <b>Озвучка</b>
+    <span id="vdToggle">▾</span>
+  </div>
+  <div class="vd-body">
+    <div class="vd-row">
+      <label for="vSel">Голос</label>
+      <select id="vSel"><option>Загружаю голоса…</option></select>
+    </div>
+    <div class="vd-row">
+      <label for="vRate">Скорость · <span class="vd-val" id="vRateVal">0.9</span></label>
+      <input type="range" id="vRate" min="0.5" max="1.3" step="0.05" value="0.9">
+    </div>
+    <div class="btn-row">
+      <button class="btn btn-sm btn-blue" id="vTest">▶ Проверить</button>
+      <button class="btn btn-sm btn-white" id="vStop">■ Стоп</button>
+    </div>
+    <p class="vd-note">Голоса берутся из системы. На macOS турецкий голос Yelda ставится в «Универсальный доступ → Устный контент».</p>
+    <div class="vd-warn" id="vWarn" style="display:none"></div>
+  </div>
+</aside>
+
+<script src="app.js"></script>
+</body>
+</html>
